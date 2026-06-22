@@ -1,0 +1,38 @@
+.spinner{ 
+       position:fixed ;
+       top: 0;
+       left: 0;
+       height: 100%;
+       width: 100%;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       background-color: rgba(255,255,255,0.8);
+} 
+
+
+.commentCard{ 
+     height: 100%;
+     flex:1;
+} 
+
+
+.card-header h4{ 
+       text-overflow: ellipsis;
+       white-space: nowrap;
+       overflow: hidden;
+} 
+
+.card{ 
+       transition: all 0.4s linear;
+}
+
+.card:hover{ 
+       transform: scale(1.05);
+}
+
+
+
+body{ 
+      background-color: beige;
+}
